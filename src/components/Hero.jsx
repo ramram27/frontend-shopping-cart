@@ -1,10 +1,10 @@
-import React from 'react'
-import img from "/cart.png"
+/* eslint-disable react/no-unescaped-entities */
+import img from "/cart2.png"
 import { Link } from 'react-router-dom'
 const Hero = () => {
     return (
         <section>
-            <div className="container mx-auto flex px-5 py-12 md:flex-row flex-col-reverse items-center">
+            <div className="container mx-auto flex px-5 py-12 md:flex-row flex-col-reverse items-center bg-gray-1">
                 <div className="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left  md:mb-0 items-center text-center">
                     <h1 className=" sm:text-4xl text-3xl mb-4 font-bold">
                         Welcome To Shopping Cart </h1>
@@ -22,7 +22,7 @@ const Hero = () => {
                 </div>
                 <div className="lg:max-w-lg lg:w-full md:w-1/3 w-full" id='hero-img'>
                     <img
-                        className="object-cover object-center rounded p-5"
+                        className="object-cover object-center rounded p-5  hover:scale-110 transition duration-300"
                         alt="hero"
                         src={img}
                     />
